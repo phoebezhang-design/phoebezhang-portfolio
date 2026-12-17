@@ -4,3 +4,14 @@
 @media(min-width:1600px){.hero h1{font-size:110px}}
 @media(max-width:767px){.shell{padding:0 6%}.site-header{height:83px}.wordmark{font-size:21px}.menu-toggle{display:block;font-size:12px;background:none;border:0;padding:12px 0 12px 12px}.navigation{display:none;position:absolute;top:82px;left:0;right:0;background:var(--paper);z-index:10;padding:25px 6%;border-bottom:1px solid var(--line);gap:25px;flex-direction:column}.navigation.is-open{display:flex}.hero{padding:45px 0}.hero h1{font-size:clamp(42px,8.8vw,67px);margin-top:30px}.hero-bottom{align-items:flex-start;flex-direction:column;gap:25px;max-width:85%;margin-top:25px}.hero-bottom p{font-size:13px;max-width:300px}.hero-star{font-size:48px;bottom:43px}.section-heading{padding:20px 0 24px}.project-grid{grid-template-columns:1fr;gap:34px}.project-meta>span{font-size:10px}.project-arrow{opacity:1}.intro-strip{grid-template-columns:1fr;gap:25px;padding:40px 0;margin-top:50px}.intro-strip h2,.about-copy h2,.services h2{letter-spacing:-1px}.cta{padding:40px 0 50px}.cta>a{letter-spacing:-1.2px;font-size:34px}footer{flex-wrap:wrap;font-size:9px;gap:20px}footer>*{width:calc(50% - 10px)}footer>:nth-child(even){text-align:right}.page-intro{padding:45px 0 40px}.page-intro h1{font-size:clamp(42px,8.5vw,65px);letter-spacing:-.06em}.about-grid{grid-template-columns:1fr;gap:35px;padding-bottom:45px}.portrait-placeholder{min-height:350px}.services{grid-template-columns:1fr;gap:30px;padding:40px 0 55px}.services li{font-size:16px}.contact-grid{grid-template-columns:1fr;gap:40px;padding:30px 0}.contact-details{grid-template-columns:1fr 1fr;gap:15px}.contact-signoff{padding:35px 0 45px}.portfolio-work{padding-bottom:50px}.desktop-break{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Published project previews and PDF actions */
+.portfolio-cover{aspect-ratio:4/3;background:#e8e5df}
+.portfolio-cover img{object-fit:contain}
+.project-meta{flex-wrap:wrap;align-items:baseline}
+.project-meta h3{font-size:clamp(16px,1.5vw,21px)}
+.project-meta>span{font-size:12px;color:var(--muted)}
+.portfolio-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin-top:20px;padding-bottom:8px}
+.portfolio-actions .text-link{font-size:14px;min-height:32px;align-items:center;padding-bottom:4px}
+.portfolio-actions>span{font-size:12px;color:var(--muted)}
+@media(max-width:767px){.portfolio-actions{gap:10px 16px}.portfolio-actions .text-link{min-height:44px}}
